@@ -35,7 +35,7 @@ public class SqlTest {
     public static void tearDown() {
         cleanDatabase();
     }
-
+    //Успешная аторизация
     @Test
     public void successLogin() {
         var loginPage = open("http://localhost:9999/", LoginPage.class);
@@ -44,7 +44,7 @@ public class SqlTest {
         var verificationCode = DataMySql.getVerificationCode();
         verificationPage.validVerify(verificationCode.getCode());
     }
-
+    //
     @Test
     public void randomError() {
         var loginPage = open("http://localhost:9999/", LoginPage.class);
@@ -53,7 +53,7 @@ public class SqlTest {
         loginPage.verifyErrorNotification();
 
     }
-
+    //
     @Test
     public void randomCodeError() {
         var loginPage = open("http://localhost:9999/", LoginPage.class);

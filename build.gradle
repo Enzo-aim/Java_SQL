@@ -1,6 +1,5 @@
 plugins {
     id 'java'
-    id "io.freefair.lombok" version "5.0.0-rc4"
 }
 
 group = 'ru.netology'
@@ -17,6 +16,8 @@ dependencies {
     testImplementation 'com.codeborne:selenide:6.17.2'
     testImplementation 'mysql:mysql-connector-java:8.0.32'
     testImplementation 'commons-dbutils:commons-dbutils:1.7'
+    testCompileOnly("org.projectlombok:lombok:1.18.42")
+    testAnnotationProcessor("org.projectlombok:lombok:1.18.42")
 }
 
 test {
